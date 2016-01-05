@@ -37,10 +37,9 @@ keyPresser.Press(116,50);//F5
 //Shift+F9
 * "31 36 33 35 39 31 30 31 37 31 0D 0A"://3
 //Ctrl+Shift+T Last 10 closet links
-* "32 33 35 31 30 36 34 34 34 33 0D 0A"://4
-//F11
+* "32 33 35 31 30 36 34 34 34 33 0D 0A"://4 //F11
 * "31 32 31 37 33 34 36 37 34 37 0D 0A"://5
-;//Shift+Esc TaskManager
+//Shift+Esc TaskManager
                  
                 case "71952287"://6
 
