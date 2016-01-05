@@ -9,7 +9,7 @@ Addictional libraries:
 Keykode:
 
 ***
-  Hex code//Button to Remote Controller//Key(s) on keyboard
+  Hex code//Button to Remote IR Controller//Key(s) on keyboard
 * "34 30 30 31 39 31 38 33 33 35 0D 0A"//**CH+**//**F5**
 * "35 33 31 36 30 32 37 0D 0A"//**CH**//**Space**
 * "33 38 31 30 30 31 30 36 35 31 0D 0A"//**CH-**//**Ctrl+Tab**
