@@ -6,7 +6,10 @@ Using this code to create PC control from presentation swith Ardruino uno and ot
 Addictional libraries: 
 *  [jSSC-2.6.0-Release ](https://code.google.com/p/java-simple-serial-connector/)
 
-Keykode
+Keykode:
+
+***
+
 * "34 30 30 31 39 31 38 33 33 35 0D 0A"://CH+//F5
 * "35 33 31 36 30 32 37 0D 0A"://CH//Space
 * "33 38 31 30 30 31 30 36 35 31 0D 0A"://CH-;//Ctrl+Tab
@@ -24,14 +27,7 @@ Keykode
 * "31 36 33 35 39 31 30 31 37 31 0D 0A"://3 //Ctrl+Shift+T Last 10 closet links
 * "32 33 35 31 30 36 34 34 34 33 0D 0A"://4 //F11
 * "31 32 31 37 33 34 36 37 34 37 0D 0A"://5 //Shift+Esc TaskManager
-                 
-                case "71952287"://6
-
-                    break;
-                case "851901943"://7
-
-                    break;
-                case "465573243"://8
-
-                    break;
-                case "1053031451"://9
+* "71952287"://6
+* "851901943"://7
+* "465573243"://8
+* "1053031451"://9
