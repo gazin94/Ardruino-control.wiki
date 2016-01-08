@@ -33,3 +33,21 @@ Keykode:
 * "1053031451"//9//****
 
 ***
+Ardruino conde
+#include <Keyboard.h>
+#include <IRremote.h>
+int RECV_PIN = 11;
+IRrecv irrecv(RECV_PIN); //Создаем объект получения сигнала с определнного порта
+decode_results results; //Переменная, хранящая результат
+void setup()
+{
+  Serial.begin(9600);
+  irrecv.enableIRIn(); // Начинаем прием
+}
+void loop() {
+  if (irrecv.decode(&results)) //При получении сигнала...
+  {
+    Serial.println(results.value); //…выводим его значение в последовательный порт
+    irrecv.resume(); // Получаем следующее значение
+  }
+}`
