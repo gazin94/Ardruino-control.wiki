@@ -34,7 +34,6 @@ Keykode:
 
 ***
 Ardruino code:
-
 <pre><code>
 #include <Keyboard.h>
 #include <IRremote.h>
