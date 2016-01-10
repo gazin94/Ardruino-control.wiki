@@ -35,7 +35,7 @@ Keykode:
 ***
 Ardruino code:
 
-
+<pre><code>
 #include <Keyboard.h>
 #include <IRremote.h>
 int RECV_PIN = 11;
@@ -53,5 +53,6 @@ Serial.println(results.value); //…выводим его значение в п
 irrecv.resume(); // Получаем следующее значение
 }
 }
+</code></pre>
 
 ***
