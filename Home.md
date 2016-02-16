@@ -2,6 +2,13 @@
 Using this code to create PC control from presentation swith Ardruino uno and other interst thinks
 
 ***
+Unpining
+
+* Yellow=Out(Digital 11) 
+* Red= + 3.3V
+* Black= - GND
+
+***
 
 Addictional libraries: 
 *  [jSSC-2.6.0-Release ](https://code.google.com/p/java-simple-serial-connector/)
